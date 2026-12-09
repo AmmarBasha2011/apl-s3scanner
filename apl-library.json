@@ -1,20 +1,20 @@
 {
-  "name": "s3scanner",
-  "package": "S3Scanner",
-  "version": "1.0.0",
-  "title": "مكتبة s3scanner — مكتبة S3Scanner للغة APL للغة APL",
-  "description": "مكتبة S3Scanner للغة APL. كلمات عربية للغة APL تلف حزمة S3Scanner.",
-  "entry": "s3scanner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "S3Scanner"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "s3scanner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-s3scanner"
+ "name": "s3scanner",
+ "package": "S3Scanner",
+ "version": "1.0.0",
+ "title": "مكتبة s3scanner للغة APL",
+ "description": "مكتبة S3Scanner للغة APL. كلمات عربية للغة APL تلف حزمة S3Scanner.",
+ "entry": "s3scanner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "S3Scanner"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "s3scanner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-s3scanner"
 }
