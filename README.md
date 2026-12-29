@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة s3scanner للغة APL
 
 مكتبة S3Scanner للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `S3Scanner`.
